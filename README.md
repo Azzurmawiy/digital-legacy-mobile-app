@@ -294,4 +294,5 @@ celery -A config.celery worker -P solo -l info
 
 *Digital Legacy App — Group 16, ABU Zaria Computer Engineering*
 #   d i g i t a l - l e g a c y - m o b i l e - a p p  
+ #   d i g i t a l - l e g a c y - m o b i l e - a p p  
  
